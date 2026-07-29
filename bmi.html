@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>BMI Calculator | FitZone Pro</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="container">
+
+<nav>
+
+<div class="logo">
+
+FitZone Pro
+
+</div>
+
+<ul>
+
+<li><a href="/">Home</a></li>
+<li><a href="/about">About</a></li>
+<li><a href="/services">Services</a></li>
+<li><a href="/trainers">Trainers</a></li>
+<li><a href="/bmi">BMI</a></li>
+<li><a href="/membership">Membership</a></li>
+<li><a href="/gallery">Gallery</a></li>
+<li><a href="/contact">Contact</a></li>
+<li><a href="/register">Join</a></li>
+
+</ul>
+
+</nav>
+
+</div>
+
+</header>
+
+<section class="hero">
+
+<div class="container">
+
+<div class="hero-content fade-up">
+
+<h1>
+
+BMI <span>Calculator</span>
+
+</h1>
+
+<p>
+
+Calculate your Body Mass Index (BMI) to understand whether your weight is within a healthy range.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<div class="section-title">
+
+<h2>
+
+Calculate Your BMI
+
+</h2>
+
+<p>
+
+Enter your height and weight below.
+
+</p>
+
+</div>
+
+<div class="bmi-box">
+
+<form onsubmit="event.preventDefault(); calculateBMI();">
+
+<label>Height (cm)</label>
+
+<input
+type="number"
+id="height"
+placeholder="Enter your height">
+
+<label>Weight (kg)</label>
+
+<input
+type="number"
+id="weight"
+placeholder="Enter your weight">
+
+<button class="btn" type="submit">
+
+Calculate BMI
+
+</button>
+
+</form>
+
+<div id="result" class="bmi-result">
+
+Your BMI result will appear here.
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+<!-- ================= BMI GUIDE ================= -->
+
+<section>
+
+<div class="container">
+
+<div class="section-title">
+
+<h2>BMI Categories</h2>
+
+<p>Understand what your BMI result means.</p>
+
+</div>
+
+<div class="cards">
+
+<div class="card">
+
+<div class="card-content">
+
+<h3>Underweight</h3>
+
+<p>
+
+BMI less than <strong>18.5</strong><br><br>
+
+You may need to gain weight through a balanced diet and proper exercise.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<div class="card-content">
+
+<h3>Normal Weight</h3>
+
+<p>
+
+BMI between <strong>18.5 - 24.9</strong><br><br>
+
+Great! Maintain your healthy lifestyle with regular workouts.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<div class="card-content">
+
+<h3>Overweight</h3>
+
+<p>
+
+BMI between <strong>25 - 29.9</strong><br><br>
+
+Focus on regular exercise and healthy eating habits.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<div class="card-content">
+
+<h3>Obese</h3>
+
+<p>
+
+BMI <strong>30 or above</strong><br><br>
+
+Consult a healthcare professional and begin a structured fitness plan.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= FITNESS TIPS ================= -->
+
+<section>
+
+<div class="container">
+
+<div class="glass text-center" style="padding:60px;">
+
+<h2 class="text-red">
+
+Healthy Lifestyle Tips
+
+</h2>
+
+<p class="mt-20">
+
+✔ Exercise at least 30–60 minutes daily.<br><br>
+
+✔ Eat a balanced diet rich in protein, fruits, and vegetables.<br><br>
+
+✔ Stay hydrated throughout the day.<br><br>
+
+✔ Sleep 7–8 hours every night.<br><br>
+
+✔ Stay consistent and track your progress.
+
+</p>
+
+<div class="mt-40">
+
+<a href="/register" class="btn">
+
+Join FitZone Pro
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+<div class="container">
+
+<p>
+
+© 2026 FitZone Pro Gym. All Rights Reserved.
+
+</p>
+
+<p class="mt-20">
+
+Designed with ❤️ using Flask, HTML, CSS & JavaScript.
+
+</p>
+
+</div>
+
+</footer>
+
+<!-- ================= SCROLL TO TOP ================= -->
+
+<button id="topBtn" onclick="scrollToTop()">
+
+<i class="fas fa-arrow-up"></i>
+
+</button>
+
+<!-- ================= JAVASCRIPT ================= -->
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Our Trainers - Fitness Gym</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <nav>
+            <h1>FITNESS GYM</h1>
+
+            <ul>
+                <li><a href="/">Home</a></li>
+                <li><a href="/about">About</a></li>
+                <li><a href="/trainers">Trainers</a></li>
+                <li><a href="/contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <!-- Trainer Section -->
+    <section class="trainers">
+
+        <h2>Our Professional Trainers</h2>
+
+        <p class="trainer-intro">
+            Meet our certified trainers who help you achieve your fitness goals
+            with expert guidance and personalized training.
+        </p>
+
+
+        <div class="trainer-container">
+
+
+            <div class="trainer-card">
+
+                <img src="{{ url_for('static', filename='images/trainer1.jpg') }}" 
+                alt="John Smith">
+
+                <h3>John Smith</h3>
+
+                <h4>Strength Trainer</h4>
+
+                <p>
+                    Expert in strength training, muscle building and workout planning.
+                </p>
+
+            </div>
+
+
+
+            <div class="trainer-card">
+
+                <img src="{{ url_for('static', filename='images/trainer2.jpg') }}" 
+                alt="Emma Wilson">
+
+                <h3>Emma Wilson</h3>
+
+                <h4>Yoga Trainer</h4>
+
+                <p>
+                    Helps clients improve flexibility, balance and overall wellness.
+                </p>
+
+            </div>
+
+
+
+            <div class="trainer-card">
+
+                <img src="{{ url_for('static', filename='images/trainer3.jpg') }}" 
+                alt="Mike Johnson">
+
+                <h3>Mike Johnson</h3>
+
+                <h4>Personal Trainer</h4>
+
+                <p>
+                    Specializes in fitness transformation and personal coaching.
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            © 2026 Fitness Gym. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+</body>
+</html>

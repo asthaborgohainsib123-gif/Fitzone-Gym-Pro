@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Admin Dashboard | FitZone Pro</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="container">
+
+<nav>
+
+<div class="logo">
+
+FitZone Pro Admin
+
+</div>
+
+<ul>
+
+<li><a href="/">Home</a></li>
+<li><a href="/admin">Admin</a></li>
+
+</ul>
+
+</nav>
+
+</div>
+
+</header>
+
+<section>
+
+<div class="container">
+
+<div class="section-title">
+
+<h2>
+
+Registered Members
+
+</h2>
+
+<p>
+
+All members registered through the FitZone Pro website.
+
+</p>
+
+</div>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>ID</th>
+<th>Name</th>
+<th>Email</th>
+<th>Phone</th>
+<th>Age</th>
+<th>Gender</th>
+<th>Goal</th>
+<th>Plan</th>
+<th>Address</th>
+<th>Joining Date</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+{% for member in members %}
+
+<tr>
+
+<td>{{ member[0] }}</td>
+<td>{{ member[1] }}</td>
+<td>{{ member[2] }}</td>
+<td>{{ member[3] }}</td>
+<td>{{ member[4] }}</td>
+<td>{{ member[5] }}</td>
+<td>{{ member[6] }}</td>
+<td>{{ member[7] }}</td>
+<td>{{ member[8] }}</td>
+<td>{{ member[9] }}</td>
+
+</tr>
+
+{% endfor %}
+
+</tbody>
+
+</table>
+
+<br><br>
+
+<div class="text-center">
+
+<a href="/" class="btn">
+
+<i class="fas fa-home"></i>
+
+&nbsp;
+
+Back to Home
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<div class="container">
+
+<p>
+
+© 2026 FitZone Pro Gym. All Rights Reserved.
+
+</p>
+
+<p class="mt-20">
+
+Admin Dashboard • Flask • SQLite
+
+</p>
+
+</div>
+
+</footer>
+
+<button id="topBtn" onclick="scrollToTop()">
+
+<i class="fas fa-arrow-up"></i>
+
+</button>
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+
+</html>
